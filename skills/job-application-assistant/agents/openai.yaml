@@ -1,0 +1,9 @@
+interface:
+  display_name: "Job Application Assistant"
+  short_description: "Prepare truthful, supervised job applications"
+  brand_color: "#176B5B"
+  default_prompt: "Use $job-application-assistant to evaluate this role and prepare a verified application package. Stop before final submission."
+
+policy:
+  allow_implicit_invocation: true
+

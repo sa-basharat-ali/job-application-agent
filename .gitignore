@@ -1,0 +1,29 @@
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Private user workspaces and generated application material
+workspace/
+private/
+applications/by_job/
+applications/application_tracker.csv
+applications/review_queue.md
+resumes/master/
+resumes/tailored/
+cover_letters/tailored/
+validation/
+
+# Resumes and application artifacts should not be committed
+*.docx
+*.pdf
+*.png
+
